@@ -1,0 +1,23 @@
+# Maven build
+backend/target/
+
+# Eclipse
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/.factorypath
+
+# React
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
