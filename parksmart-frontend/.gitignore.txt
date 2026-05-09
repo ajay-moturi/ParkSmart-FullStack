@@ -1,0 +1,16 @@
+# Don't upload node_modules (100,000+ files)
+node_modules/
+
+# Don't upload build folder
+dist/
+build/
+
+# Don't upload environment files
+.env
+.env.local
+
+# Don't upload logs
+*.log
+
+# Don't upload VS Code settings
+.vscode/

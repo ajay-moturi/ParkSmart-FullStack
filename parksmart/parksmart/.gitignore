@@ -1,0 +1,19 @@
+# Maven build folder
+target/
+
+# Eclipse files
+.classpath
+.project
+.settings/
+.factorypath
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
